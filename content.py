@@ -284,11 +284,11 @@ KPIS = '<div class="kpis">' + "".join(
 
 S = []
 
-S.append(("Executive summary", p("Collective is taking Sherlock from France into the UK and the rest of Europe, and the first UK hires will set the pace for everything that follows. This plan shows how I would deliver them: a clear hiring order agreed with the founders, sharp scorecards for each role, a talent map of where UK recruitment-tech sellers and AI engineers actually sit, and a delivery engine run on Sherlock itself.")
+S.append(("Executive summary", p("Collective is taking Sherlock from France into the UK and the rest of Europe, and the first UK hires will set the pace for everything that follows. This plan shows how I would deliver them as a senior, hands-on partner who owns every search and pays for himself many times over: a clear hiring order agreed with the founders, sharp scorecards for each role, a talent map of where UK recruitment-tech sellers and AI engineers actually sit, and a delivery engine run on Sherlock itself. In short: I will find, assess and close top profiles for Collective across go-to-market and tech/product, in the UK first and then across Europe.")
  + cards([
     ("What Collective needs", "UK Account Executives and SDRs who can sell an AI sourcing agent to recruitment agencies, staffing firms and in-house teams, plus tech and product talent to keep the product ahead."),
     ("Why it is hard", "The best UK sellers in this space already work for recruitment-tech vendors, job boards and well-funded AI sourcing rivals, and founders have little time to spare."),
-    ("How I would deliver", "Founder-agreed priorities, Sherlock-led sourcing backed by my own network, fast structured screening, and a weekly update that shows exactly where every search stands."),
+    ("How I would deliver", "Founder-agreed priorities, Sherlock-led sourcing backed by my own network, a first calibrated shortlist in week 2, structured screening and a weekly update that shows exactly where every search stands. Every pipeline, map and playbook stays with Collective."),
  ])
  + stats([
     ("Week 1", "Intake done", "Hiring order, scorecards and target maps agreed with the founders"),
@@ -380,7 +380,9 @@ S.append(("UK talent map", table(["Tier", "Where the talent sits", "Titles to ap
     ["2. Job boards and talent platforms", "UK job boards and LinkedIn Talent Solutions", "Agency-facing sales and account managers", "They know every agency buyer by name"],
     ["3. AI sourcing and recruiting tools", "AI sourcing, interview and CRM tools active in the UK", "AEs and SDRs selling AI to recruiters", "Already pitch AI to the same buyers; test appetite for an earlier-stage company"],
     ["4. Former agency recruiters in sales", "Recruiters who moved into rec-tech or SaaS sales", "AEs, SDRs, Customer Success", "Speak the buyer's language from day one; my own network is strongest here"],
-    ["5. AI and product talent", "AI start-ups, scale-ups and big tech in London and Paris", "AI engineers, full-stack engineers, PMs", "Lead with the agentic search problem and the product's scale"],
+    ["5. AI and search engineers", "AI start-ups, LLM and search companies, and big-tech AI teams in London and Paris", "AI and ML engineers, search and ranking engineers", "Lead with agentic search across 800M+ profiles and real ownership of the problem"],
+    ["6. Full-stack and platform engineers", "London and Paris SaaS scale-ups with modern Python and TypeScript stacks", "Full-stack, backend and platform engineers", "A small team where one engineer ships features used by 15,000+ recruiters"],
+    ["7. Product talent", "B2B SaaS, HR-tech and AI tool companies", "Product Managers, AI Product Managers", "Direct access to recruiters as users and a fast build, test and ship loop"],
  ])
  + note("Off-limits check: no approach to people at Collective's own customers, such as TEKsystems, Robert Half, Robert Walters, Extia and Grant Alexander, without the founders' explicit approval.")))
 
@@ -465,6 +467,30 @@ S.append(("A power user from day one", cards([
     ("Proof for sales", "Hiring results on Sherlock could become a UK case study the sales team can use."),
  ], "two")))
 
+S.append(("What the mission returns", p("A fixed-length mission is the most cost-effective way to build the first UK team. The comparison below uses typical UK agency terms and is illustrative, but the shape of the return is clear.")
+ + table(["", "Agency route", "This mission"], [
+    ["Cost for 4–5 UK hires (AE, SDR, Customer Success, further AEs)", "20–25% of first-year salary per hire: roughly £60,000–£100,000 in fees", "A fixed day rate for a 6–8 week mission, agreed up front"],
+    ["Who owns the search", "Several agencies, each working their own database", "One senior owner across every role, with one consistent bar"],
+    ["Speed", "Shortlists when an agency has candidates", "First calibrated shortlist in week 2, then weekly"],
+    ["Market knowledge", "Kept by each agency", "Talent maps, scorecards and pipelines handed to Collective"],
+    ["Proof for the product", "None", "Every hire sourced on Sherlock: a UK case study and product feedback"],
+ ])
+ + cards([
+    ("Hires that stick", "90–95% of the offers I have managed have been accepted, so founders do not lose weeks to late declines or restarts."),
+    ("Seats filled sooner", "Every month a UK Account Executive seat stays empty is a month of pipeline Collective does not build. Starting shortlists in week 2 brings revenue forward."),
+    ("Assets that stay", "At the end of the mission Collective keeps the full UK talent map, warm pipelines, scorecards, interview kits and outreach templates, ready for the next hires."),
+ ])
+ + note("Illustrative figures based on typical UK agency fees of 20–25% of first-year salary; actual savings depend on salaries and the number of hires.")))
+
+S.append(("How I work", cards([
+    ("One owner", "I run every search myself from intake to signed offer. No hand-offs, no juniors, one point of contact for the founders."),
+    ("Founder time protected", "Founders see only calibrated finalists. I handle sourcing, screening, references and logistics, and prepare each interviewer."),
+    ("Full transparency", "A one-page update every Friday and a live pipeline in Collective's own tools, so everyone can see where every search stands."),
+    ("A high bar", "Every shortlist is checked against the agreed scorecard before it is shared, with the evidence behind each recommendation."),
+    ("Close with care", "Expectations on pay, notice and counter-offers are tested from the first call, so offers land and candidates start."),
+    ("Clean handover", "Pipelines, talent maps, scorecards and templates are documented and left in Collective's systems at the end of the mission."),
+ ], "two")))
+
 S.append(("Summary of fit", cards([
     ("I know the buyer", "Years on the agency side means I understand how UK recruitment firms work, buy and use sourcing tools."),
     ("GTM hiring depth", "120+ GTM hires from SDRs and AEs to Heads of Sales, VPs and CROs, plus Customer Success and product marketing."),
@@ -473,7 +499,7 @@ S.append(("Summary of fit", cards([
     ("Freelance and contract", "Placed freelancers and contractors alongside permanent hires, agreeing day rates, start dates and extensions."),
     ("Outbound by default", "I have always found my own candidates through headhunting, mapping and referrals."),
     ("Delivery and close", "75% fill rate and 90–95% of offers accepted across 10–15 live roles at once."),
-    ("Ready now", "London-based, available immediately and comfortable on site, working directly with founders."),
+    ("Ready now", "London-based and available immediately: intake in week 1, first calibrated shortlist in week 2, working directly with the founders."),
 ], "two")))
 
 def nav():
