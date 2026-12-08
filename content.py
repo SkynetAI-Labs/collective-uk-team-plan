@@ -303,7 +303,7 @@ S.append(("The mission and how this plan responds", table(["What the role asks f
     ["Contribute to recruitment operations", "Process, tracking, interview kits, templates and reporting", "13, 14"],
     ["Work closely with the founding team", "Weekly founder update, protected founder time, fast decisions", "14"],
     ["Build the team in the UK and other countries", "UK first, then a phased plan for Benelux, Spain and Switzerland", "18"],
-    ["Support client RPO missions, including DevOps and DevSecOps", "Ready to screen infrastructure and security profiles credibly", "07"],
+    ["Support client RPO missions, including DevOps and DevSecOps", "Have recruited these profiles and can screen them credibly", "07"],
     ["Bring an AI-native way of recruiting", "Every search run on Sherlock, with product feedback shared back", "10, 19"],
  ])))
 
@@ -347,7 +347,7 @@ S.append(("The hiring plan", p("Built from the roles Collective has posted for i
  ])
  + note("Closed postings are treated as hiring signals, not open roles. I would focus my own time on UK and English-language searches, and support French- or Dutch-speaking searches alongside the Paris team.")))
 
-S.append(("Client missions: DevOps, DevSecOps, SRE, Cloud and AI", p("Alongside its own team, Collective posts freelance and permanent missions for its clients across France, and a large share are infrastructure and security roles. As an RPO recruiter I would be ready to support these searches too.")
+S.append(("Client missions: DevOps, DevSecOps, SRE, Cloud and AI", p("Alongside its own team, Collective posts freelance and permanent missions for its clients across France, and a large share are infrastructure and security roles. I have recruited DevOps, cloud, SRE and platform, DevSecOps and security engineers, and placed freelancers and contractors on day rates, so I am ready to support these searches too.")
  + table(["Example mission posted by Collective", "Client context", "Key skills", "Rate"], [
     ["Cloud / DevSecOps Engineer, AI", "Industrialising generative and agentic AI at scale", "CI/CD and GitOps, infrastructure as code, IAM and secrets, monitoring", "€600–650 a day"],
     ["Expert DevSecOps / Platform Engineer, GCP and agentic AI", "Large energy group", "Software factory, secure deployment and supervision of AI services", "Not stated"],
@@ -362,7 +362,7 @@ S.append(("Client missions: DevOps, DevSecOps, SRE, Cloud and AI", p("Alongside 
     ["Observability and incident response", "Reliability under pressure"],
     ["Cloud depth: AWS, Azure or GCP", "Matches the client's platform"],
  ])
- + note("I have built 16 hands-on DevSecOps, cloud security and AI labs myself (GitLab and GitHub CI/CD with SAST, Terraform on AWS, Kubernetes hardening), so I can screen these profiles credibly. Many of these missions are French-speaking; I would focus on English-language and UK searches and support the rest alongside the Paris team.")))
+ + note("On top of recruiting these roles, I have built 16 hands-on DevSecOps, cloud security and AI labs myself (GitLab and GitHub CI/CD with SAST, Terraform on AWS, Kubernetes hardening), so I can screen these profiles credibly. Many of these missions are French-speaking; I would focus on English-language and UK searches and support the rest alongside the Paris team.")))
 
 S.append(("What great looks like: role scorecards", table(["Role", "Must-haves", "Signals that predict success"], [
     ["Account Executive, UK", "B2B SaaS closing experience; sold into recruitment, HR-tech or staffing", "Quota history, short sales cycles, credible with agency owners, loves demoing product"],
@@ -468,7 +468,9 @@ S.append(("A power user from day one", cards([
 S.append(("Summary of fit", cards([
     ("I know the buyer", "Years on the agency side means I understand how UK recruitment firms work, buy and use sourcing tools."),
     ("GTM hiring depth", "120+ GTM hires from SDRs and AEs to Heads of Sales, VPs and CROs, plus Customer Success and product marketing."),
-    ("Technical credibility", "IT and technical recruitment experience, 16 hands-on AI, cloud and DevSecOps labs, and Google AI and cloud certificates."),
+    ("Technical credibility", "Recruited software, AI, data, DevOps, cloud and security engineers, product managers and CTOs, backed by 16 hands-on labs and Google AI and cloud certificates."),
+    ("RPO delivery", "Worked embedded in client teams under their brand and ATS, owning whole hiring campaigns on day-rate and retained terms."),
+    ("Freelance and contract", "Placed freelancers and contractors alongside permanent hires, agreeing day rates, start dates and extensions."),
     ("Outbound by default", "I have always found my own candidates through headhunting, mapping and referrals."),
     ("Delivery and close", "75% fill rate and 90–95% of offers accepted across 10–15 live roles at once."),
     ("Ready now", "London-based, available immediately and comfortable on site, working directly with founders."),
